@@ -1,0 +1,6 @@
+{
+  "ignore": ["**/*"],
+  "watch": false,
+  "ext": "none",
+  "restartable": false
+}
